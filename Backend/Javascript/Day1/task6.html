@@ -1,0 +1,17 @@
+<script>
+    function createCounter() {
+        let count = 10
+        return function() {
+            count++
+            console.log(count);
+            
+        }
+    }
+    let firstCounter = createCounter()
+    let secondCounter = createCounter()
+    firstCounter()
+    firstCounter()
+    secondCounter()
+    firstCounter()
+
+</script>
