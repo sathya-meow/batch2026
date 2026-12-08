@@ -1,0 +1,21 @@
+<script>
+    const objarr = [{ name: "HTML", price: 3000 },
+        { name: "JS", price: 5000 },
+        { name: "CSS", price: 7000 },
+        { name: "React", price: 12000 }
+]
+
+const first = objarr.find(course => 
+    course.price >= 5000 && course.price <= 10000
+);
+
+console.log(first);
+
+const all = objarr.filter(course => 
+    course.price >= 5000 && course.price <= 10000
+)
+
+console.log(all);
+
+
+</script>
