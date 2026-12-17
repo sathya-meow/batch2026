@@ -23,7 +23,7 @@ const App = () => {
       </ActionButton>
 
     </div>
-  );
-};
+  )
+}
 
-export default App;
+export default App

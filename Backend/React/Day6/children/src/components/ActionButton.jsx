@@ -1,11 +1,10 @@
 const ActionButton = ({ variant, children }) => {
-  return (
+  return (<>
     <button className={`rounded-lg px-4 py-2 font-bold text-white ${
-      variant === "primary" ? "bg-blue-600" : "bg-red-600"
-    }`}>
+      variant === "primary" ? "bg-blue-600" : "bg-red-600"}`}>
       {children}
     </button>
-  );
-};
 
-export default ActionButton;
+    </>)
+}
+export default ActionButton
